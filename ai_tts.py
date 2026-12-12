@@ -1,4 +1,22 @@
 
+
+"""
+
+Note:
+
+Do
+
+python -m pip install edge-tts
+
+
+"""
+
+
+
+
+
+
+
 import asyncio
 import edge_tts
 import os
