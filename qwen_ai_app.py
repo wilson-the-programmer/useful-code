@@ -282,3 +282,6 @@ app = Application(
 
 app.run()
 
+
+# use termux
+
