@@ -1,3 +1,15 @@
+"""
+Controls:
+
+Up / f: Move forward
+Down / b: Move backward
+Left / Right Arrows: Turn left / right
+Space / k: Shoot
+p: Pause / Resume
+q: Exit game
+
+"""
+
 
 #!/usr/bin/env python3
 import curses, math, random, time
