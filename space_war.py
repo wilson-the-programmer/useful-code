@@ -1,7 +1,10 @@
 """
 Controls:
 
-Arrows Keys : move up, down, left and right.
+A / Left Arrow  : Move Left
+D / Right Arrow : Move Right
+W / Up Arrow    : Move Up
+Z / Down Arrow  : Move Down
 space / "k" : Shoot
 "p" : Pause / Resume 
 "q" : Exit game.
