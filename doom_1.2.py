@@ -1,3 +1,48 @@
+
+
+"""
+MOVEMENT & ROTATION
+
+  Up Arrow / f / F       : Move forward
+  Down Arrow / b / B     : Move backward
+  Left Arrow / a / A     : Rotate left (counter-clockwise) in place
+  Right Arrow / s / S    : Rotate right (clockwise) in place
+
+COMBAT & INTERACTION
+
+  Space / k / K          : Shoot
+  e / E / o / O          : Open / close door in front of you
+
+SYSTEM
+
+  p / P                  : Pause / resume (shows map while paused)
+  r / R / Space          : Restart after win or death
+  q / Q                  : Quit game
+
+"""
+
+
+"""
+Here is the updated compact doom.py with food (F) and water (W) pickups alongside health (H) and ammo (A), plus A to rotate counter-clockwise and S to rotate clockwise in place.
+​What's Added
+​Rotate in Place (A / S): Press A to turn counter-clockwise (left) and S to turn clockwise (right) without stepping forward or backward, alongside your Left/Right arrow keys.
+​Food & Water Pickups:
+​F (Food): Restores +20 HP and gives a quick stamina/morale score boost (+15 pts).
+​W (Water): Restores +15 HP and clears combat hurt/stagger state while granting +15 pts.
+​H (Medkit): Restores +30 HP.
+​A (Ammo): Adds +18 rounds.
+
+
+
+"""
+
+
+
+
+
+
+
+
 #!/usr/bin/env python3
 import curses, math, random, time
 
